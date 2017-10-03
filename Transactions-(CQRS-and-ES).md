@@ -1,6 +1,6 @@
 # Micro Transactions API
 
-This API is responsible for queries and commands that deal with micro transactions. It is designed following the CQRS pattern.
+This API is responsible for queries and commands that deal with micro transactions. It is designed following the CQRS and Event Sourcing patterns.
 
 Endpoints related to Commands will follow a RESTful design and will be asynchronous.
 Query endpoints will either be implemented in GraphQL or REST (not decided yet).
