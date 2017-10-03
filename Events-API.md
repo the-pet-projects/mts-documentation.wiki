@@ -1,0 +1,1 @@
+This API will allow clients to be notified of some events that occur within the micro transactions service. We are thinkng about using SignalR for this feature.
