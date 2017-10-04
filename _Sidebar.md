@@ -6,4 +6,6 @@
 
 **[Sequence Diagrams](https://github.com/the-pet-projects/micro-transactions-docs/wiki/Sequence-Diagrams)**
 
+**[Project Board](https://github.com/orgs/the-pet-projects/projects/2)**
+
 **[Github repositories](https://github.com/the-pet-projects/micro-transactions-docs/wiki/Github-Repositories)**
