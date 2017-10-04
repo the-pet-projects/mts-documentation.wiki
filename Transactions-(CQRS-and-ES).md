@@ -5,6 +5,7 @@ This API is responsible for queries and commands that deal with micro transactio
 Endpoints related to Commands will follow a RESTful design and will be asynchronous.
 Query endpoints will either be implemented in GraphQL or REST (not decided yet).
 
+
 ## Stores
 
 Query Store will be implemented using Cassandra or ElasticSearch (not decided yet).
